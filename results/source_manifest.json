@@ -1,0 +1,32 @@
+[
+  {
+    "path": "data/chembl_37.db",
+    "bytes": 30480314368,
+    "sha256": "4be13df3b68e25dcd0bff44bf094033b5aebe98f415acdc8c1cdf380e0c15142",
+    "source": "EMBL-EBI ChEMBL",
+    "version": "37",
+    "rights": "CC BY-SA 3.0",
+    "location": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/",
+    "restore": "Extract the SQLite member of chembl_37_sqlite.tar.gz to the recorded path and verify the uncompressed digest."
+  },
+  {
+    "path": "manual_downloaded/chineese/CID-Synonym-filtered",
+    "bytes": 4806410237,
+    "sha256": "0ab8a4a37a784cd67e757b8087ba2dc7783eacffbd0104501ba01146737918c4",
+    "source": "Locally supplied CID synonym table",
+    "version": "undated snapshot",
+    "rights": "Depositor terms unresolved",
+    "location": "local archive",
+    "restore": "Decompress the adjacent .gz to the original filename and verify the uncompressed digest."
+  },
+  {
+    "path": "PM-02B/cache/fda.zip.part",
+    "bytes": 353357144,
+    "sha256": "98f71f91fba42e487a0a2339237a4fb3f8ab362035b15be062e231b17b938092",
+    "source": "openFDA Substance",
+    "version": "2026-12-16",
+    "rights": "openFDA terms with exceptions",
+    "location": "https://download.open.fda.gov/other/substance/other-substance-0001-of-0001.json.zip",
+    "restore": "Local archive retained. Public endpoint may roll forward."
+  }
+]

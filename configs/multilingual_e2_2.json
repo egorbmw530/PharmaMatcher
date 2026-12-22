@@ -1,0 +1,22 @@
+{
+  "seed": 567,
+  "base_dataset": "data/external/multilingual_e2_1_v1",
+  "output": "data/external/multilingual_e2_2_v1",
+  "report": "reports/entity_matching/stage_e2_2",
+  "e3_report": "reports/entity_matching/stage_e3",
+  "cid_source": "manual_downloaded/chineese/CID-Synonym-filtered",
+  "glossary_source": "manual_downloaded/chineese/glossary.csv",
+  "hash_partitions": 128,
+  "checkpoint_bytes": 67108864,
+  "positive_cap_per_entity_direction": 12,
+  "negative_queries_per_language_split": 5000,
+  "negative_top_k": 6,
+  "lexical_candidate_window": 48,
+  "public_request_cap": 24,
+  "public_byte_cap": 20000000,
+  "public_spacing_seconds": 1.3,
+  "network_in_builder": false,
+  "train_models": false,
+  "evaluate_test": false,
+  "synthetic_in_main_train": false
+}

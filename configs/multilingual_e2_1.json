@@ -1,0 +1,18 @@
+{
+  "seed": 567,
+  "base_dataset": "data/external/multilingual_e2_v1",
+  "output": "data/external/multilingual_e2_1_v1",
+  "report": "reports/entity_matching/stage_e2_1",
+  "audit_cache": "data/external/team_multilingual_audit_v1",
+  "source_roots": ["teammates/molradar_project", "teammates/PharmaRadar", "manual_downloaded"],
+  "positive_cap_per_entity_direction": 12,
+  "negative_queries_per_language_split": 5000,
+  "negative_top_k": 6,
+  "lexical_candidate_window": 48,
+  "model_training": false,
+  "test_evaluation": false,
+  "network_in_processing": false,
+  "new_unknown_groups": "ReviewOnly until independent molecular-group evidence is available",
+  "grls_license": "pending_current_export_specific_rights; no commercial supervised use assumed",
+  "kegg_pubchem_namespace": "Substance SID unless an explicit compound link proves CID"
+}

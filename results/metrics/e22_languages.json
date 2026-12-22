@@ -1,0 +1,103 @@
+[
+  {
+    "language": "en",
+    "before_name_records": 61142,
+    "after_name_records": 61466,
+    "added_name_records": 324,
+    "before_distinct_strings": 60532,
+    "after_distinct_strings": 60852,
+    "before_eligible_names": 43679,
+    "after_eligible_names": 43830,
+    "eligible_name_delta": 151,
+    "eligible_names_added": 158,
+    "eligible_names_removed": 7,
+    "before_eligible_groups": 12017,
+    "after_eligible_groups": 12016,
+    "eligible_group_delta": -1,
+    "before_verified_eligible_groups": 8836,
+    "after_verified_eligible_groups": 8836,
+    "verified_eligible_group_delta": 0,
+    "chinese_forms": {},
+    "split_counts": {
+      "Train": 35328,
+      "Development": 8263,
+      "Test": 239
+    }
+  },
+  {
+    "language": "ja",
+    "before_name_records": 11521,
+    "after_name_records": 11521,
+    "added_name_records": 0,
+    "before_distinct_strings": 11150,
+    "after_distinct_strings": 11150,
+    "before_eligible_names": 7081,
+    "after_eligible_names": 7081,
+    "eligible_name_delta": 0,
+    "eligible_names_added": 0,
+    "eligible_names_removed": 0,
+    "before_eligible_groups": 5635,
+    "after_eligible_groups": 5635,
+    "eligible_group_delta": 0,
+    "before_verified_eligible_groups": 4754,
+    "after_verified_eligible_groups": 4754,
+    "verified_eligible_group_delta": 0,
+    "chinese_forms": {},
+    "split_counts": {
+      "Train": 5742,
+      "Development": 1291,
+      "Test": 48
+    }
+  },
+  {
+    "language": "zh",
+    "before_name_records": 1963,
+    "after_name_records": 1963,
+    "added_name_records": 0,
+    "before_distinct_strings": 1943,
+    "after_distinct_strings": 1943,
+    "before_eligible_names": 1150,
+    "after_eligible_names": 1150,
+    "eligible_name_delta": 0,
+    "eligible_names_added": 0,
+    "eligible_names_removed": 0,
+    "before_eligible_groups": 406,
+    "after_eligible_groups": 406,
+    "eligible_group_delta": 0,
+    "before_verified_eligible_groups": 381,
+    "after_verified_eligible_groups": 381,
+    "verified_eligible_group_delta": 0,
+    "chinese_forms": {
+      "traditional_characters": 827,
+      "shared_han_characters": 295,
+      "simplified_characters": 10,
+      "mixed_or_unresolved": 18
+    },
+    "split_counts": {
+      "Train": 902,
+      "Development": 244,
+      "Test": 4
+    }
+  },
+  {
+    "language": "ru",
+    "before_name_records": 3473,
+    "after_name_records": 3473,
+    "added_name_records": 0,
+    "before_distinct_strings": 3096,
+    "after_distinct_strings": 3096,
+    "before_eligible_names": 0,
+    "after_eligible_names": 0,
+    "eligible_name_delta": 0,
+    "eligible_names_added": 0,
+    "eligible_names_removed": 0,
+    "before_eligible_groups": 0,
+    "after_eligible_groups": 0,
+    "eligible_group_delta": 0,
+    "before_verified_eligible_groups": 0,
+    "after_verified_eligible_groups": 0,
+    "verified_eligible_group_delta": 0,
+    "chinese_forms": {},
+    "split_counts": {}
+  }
+]

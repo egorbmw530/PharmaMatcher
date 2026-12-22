@@ -1,0 +1,4 @@
+# Unit tests — unittest из stdlib; pytest нужен для исходных тестов команды.
+-r requirements-international.txt
+pytest==8.4.2
+ruff==0.17.6

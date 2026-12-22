@@ -1,0 +1,2 @@
+# CPU research environment, Python 3.10. Historical notebooks use requirements-legacy.txt.
+-r requirements-international.txt

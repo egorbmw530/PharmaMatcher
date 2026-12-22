@@ -1,0 +1,13 @@
+{
+ "seed":567,"dataset":"data/external/multilingual_e2_2_v1",
+ "authorization":"user E4-E5 attachment 01.12.2026; full EN/JA after successful smoke",
+ "dimension":768,"cpu_threads":2,"groups_per_batch":32,"views_per_group":2,
+ "temperature":0.07,"optimizer":"AdamW","weight_decay":0.0001,
+ "en_lr":0.0001,"ja_lr":0.0005,"max_epochs":30,"patience":5,
+ "english_selection":{"direction":"en_en","scenario":"Hidden Alias","index":"Development-only","primary":"group_macro_MRR","minimum_delta":0.01,"paired_group_bootstrap_lower_bound":0,"Recall@1_max_drop":0.005},
+ "japanese_selection":{"directions":["ja_ja","ja_en","en_ja"],"primary":"equal direction mean group_macro_MRR","maximum_per_direction_MRR_drop_vs_E5":0.02},
+ "japanese_task_weights":{"en_ja":0.5,"ja_ja":0.5},
+ "japanese_schedule":"one uniform pass per task per epoch; accumulate task mean losses in paired blocks; equal 1:1 task gradient weights, no group oversampling",
+ "negative_policy":"verified independent molecular structures only; uniform in-batch safe negatives; no mining from Development",
+ "test_inference":false,"encode_Test":false,"holdout_labels":false,"train_zh_ru":false,"integration":false
+}

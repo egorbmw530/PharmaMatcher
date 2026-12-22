@@ -1,0 +1,6 @@
+# Отдельная ML-среда CPU; версии, реально проверенные при аудите 29.11.2026.
+# Python 3.10.22. Это список прямых зависимостей, не полный lock.
+-r requirements-core.txt
+torch==2.14.1
+matplotlib==3.10.9
+# Для Jupyter по желанию: notebook, ipykernel.

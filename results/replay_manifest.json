@@ -1,0 +1,79 @@
+{
+  "seed": 567,
+  "e22": {
+    "version": "multilingual_e2_2_v1",
+    "date": "2026-12-01",
+    "fingerprint": "4936f0692face3f1ab72e7e8443fa33563505f073c2b4720cbde9302953bb968",
+    "parent_fingerprint": "4be35c4d7ddee10517b78bf8c809745e7d85645d42b45786923537757da00306"
+  },
+  "sapbert": {
+    "model_name": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext",
+    "names_sha256": "62781ab7767dba98a2cff7d8664d0a5941afadbb79357c824b8a008c48c8649f",
+    "count": 56607,
+    "dimension": 768,
+    "pooling": "cls",
+    "normalization": "L2",
+    "max_length": 64,
+    "revision": "090663c3ae57bf35ffe4d0d468a2a88d03051a4d",
+    "completed": 56607
+  },
+  "e5": {
+    "repo": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "files": {
+      "onnx/model_qint8_avx512_vnni.onnx": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/onnx/model_qint8_avx512_vnni.onnx",
+        "bytes": 118346824,
+        "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88"
+      },
+      "config.json": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config.json",
+        "bytes": 655,
+        "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+      },
+      "tokenizer.json": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer.json",
+        "bytes": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      },
+      "tokenizer_config.json": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer_config.json",
+        "bytes": 443,
+        "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+      },
+      "special_tokens_map.json": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/special_tokens_map.json",
+        "bytes": 167,
+        "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7"
+      },
+      "README.md": {
+        "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md",
+        "bytes": 497538,
+        "sha256": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c"
+      }
+    }
+  },
+  "b": {
+    "primary_model": "PharmaMatcher Features",
+    "mode": "features",
+    "artifact_dir": "models/pharmamatcher/full_20261129T210027269113Z",
+    "checkpoint": "features_best.pt",
+    "checkpoint_sha256": "2fd002ef49b12c7cd58f8cae00a7b96e7b939d14be9064c95cf8c5b09468f0ed",
+    "selection": "Validation MRR only, stage B accepted by user",
+    "seed": 567,
+    "reference_models": {
+      "char": {
+        "checkpoint": "char_best.pt",
+        "sha256": "6f7c6cc5db79a037854ce77606e1306ef3fcf8c00bc9ea15f1bf88149cb9b6ec",
+        "status": "retained_comparative_experiment_no_retraining"
+      },
+      "full": {
+        "checkpoint": "full_best.pt",
+        "sha256": "c90e621d0264a3ceb1d32f40e04ce197bb87f73c3ca517eaa5113e10327ed6c9",
+        "status": "retained_comparative_experiment_no_retraining"
+      }
+    },
+    "product_acceptance": false
+  }
+}

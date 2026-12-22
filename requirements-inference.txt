@@ -1,0 +1,6 @@
+# Дополнения, уже присутствующие в проверенном pytorch_env; установки не выполнялись.
+-r requirements-ml.txt
+transformers==5.20.2
+huggingface-hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0

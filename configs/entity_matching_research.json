@@ -1,0 +1,22 @@
+{
+  "primary_model": "PharmaMatcher Features",
+  "mode": "features",
+  "artifact_dir": "models/pharmamatcher/full_20261129T210027269113Z",
+  "checkpoint": "features_best.pt",
+  "checkpoint_sha256": "2fd002ef49b12c7cd58f8cae00a7b96e7b939d14be9064c95cf8c5b09468f0ed",
+  "selection": "Validation MRR only, stage B accepted by user",
+  "seed": 567,
+  "reference_models": {
+    "char": {
+      "checkpoint": "char_best.pt",
+      "sha256": "6f7c6cc5db79a037854ce77606e1306ef3fcf8c00bc9ea15f1bf88149cb9b6ec",
+      "status": "retained_comparative_experiment_no_retraining"
+    },
+    "full": {
+      "checkpoint": "full_best.pt",
+      "sha256": "c90e621d0264a3ceb1d32f40e04ce197bb87f73c3ca517eaa5113e10327ed6c9",
+      "status": "retained_comparative_experiment_no_retraining"
+    }
+  },
+  "product_acceptance": false
+}

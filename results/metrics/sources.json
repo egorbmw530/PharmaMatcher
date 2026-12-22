@@ -1,0 +1,54 @@
+{
+  "pair_validation.csv": {
+    "historical_source": "models/models_validation_comparison.csv",
+    "sha256": "3b44df3c3d3e735262b12ab733f53567ab22b2f77c9aa00edcbe476ef64cf7ad"
+  },
+  "pair_test.csv": {
+    "historical_source": "models/siamese_v2_test_metrics.csv",
+    "sha256": "ae52a956bb3fcdf247b6fedd838c361cced9213d7ce66c13fd29157076971378"
+  },
+  "english_retrieval.csv": {
+    "historical_source": "models/entity_matching_v4/retrieval_metrics.csv",
+    "sha256": "e15fcbdb1077fc65c5e620091d3d20f25b15cf2e61dde721acbc67b8ceb7db9f"
+  },
+  "experiment_b.csv": {
+    "historical_source": "models/pharmamatcher/full_20261129T210027269113Z/retrieval_metrics.csv",
+    "sha256": "9a17c093acaa71690d0255225da3ec5e50c839b1238be4a30029c10f0fc0b204"
+  },
+  "e1_selection.csv": {
+    "historical_source": "reports/entity_matching/stage_e1/model_comparison.csv",
+    "sha256": "2426a9080cb5d884e8c3488b56222bddfba548fd6afbd73bd2cd5c8212b076b6"
+  },
+  "e1_languages.csv": {
+    "historical_source": "reports/entity_matching/stage_e1/metrics_by_language.csv",
+    "sha256": "262666a23bcbb8da11006f61fb5e5f9ec0e29ac55daa6ca16d4463f7914bffa8"
+  },
+  "multiencoder.csv": {
+    "historical_source": "reports/entity_matching/stage_e4_e5/per_language_metrics.csv",
+    "sha256": "849d800de38a506162d31f30c06678cdd5da1cbf871909c47161987b7c02b8d3"
+  },
+  "index_comparison.csv": {
+    "historical_source": "reports/entity_matching/stage_mvp_v2/retrieval_comparison.csv",
+    "sha256": "36f33ce9e3f32f5b4cc8be6f64e6da02480b63338202d929fe9e19a42a04fb09"
+  },
+  "cpu_runtime.csv": {
+    "historical_source": "reports/entity_matching/stage_mvp_v2/resource_comparison.csv",
+    "sha256": "3a34909ff805a1e93d8465ede28fea6b32b1894688f80bcd2687cb92c114e9a4"
+  },
+  "e22_pairs.json": {
+    "historical_source": "data/external/multilingual_e2_2_v1/pair_summary.json",
+    "sha256": "ddc2aba492bbfddea7b836854dc4b1fb0291a00b30a90c0e6e7ba61575b7270d"
+  },
+  "e22_languages.json": {
+    "historical_source": "data/external/multilingual_e2_2_v1/language_summary.json",
+    "sha256": "7dd5c2ae2c991f7d8de74c3722c77936de28af6857be3eccb94cb3ad4003bb2d"
+  },
+  "product_pilot.csv": {
+    "historical_source": "reports/entity_matching/stage_product_pilot/model_comparison.csv",
+    "sha256": "11474b1e967b9670c7ce296e2872e1f8f0894b38670ffe373591a4a574c5380b"
+  },
+  "e45_denominators.json": {
+    "historical_source": "reports/entity_matching/stage_e4_e5/actual_training_denominators.json",
+    "sha256": "2709e34499f464e8cb2db32124bc67d97e973140ab33893ff2e837496f533920"
+  }
+}

@@ -1,0 +1,4 @@
+# Опциональный UI для новых notebooks. CLI runner не требует Jupyter.
+-r requirements-international.txt
+notebook
+ipykernel

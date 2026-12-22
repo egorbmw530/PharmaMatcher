@@ -1,0 +1,5 @@
+﻿version,scope,method,queries,initialization_seconds,median_ms,p95_ms,peak_RSS_bytes,index_bytes,reference_bytes,execution_platform
+v1,live_fresh_encoder_runtime,e5,3,8.437372700020205,2970.2505000168458,13282.039020012598,1771442176,271821608,142288954,"Windows CPU2; small N, first request includes cold model load"
+v1,live_fresh_encoder_runtime,fusion,3,8.437372700020205,2434.910799987847,2984.427220004727,1771442176,271821608,142288954,"Windows CPU2; small N, first request includes cold model load"
+v2,live_fresh_encoder_runtime,e5,3,14.151868499990087,2492.5716999860015,12262.448170006974,2282405888,471425496,775123150,"Windows CPU2; small N, first request includes cold model load"
+v2,live_fresh_encoder_runtime,fusion,3,14.151868499990087,3380.664099997375,4129.771270000492,2282405888,471425496,775123150,"Windows CPU2; small N, first request includes cold model load"

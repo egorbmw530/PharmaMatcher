@@ -1,0 +1,19 @@
+{
+  "seed": 567,
+  "dataset": "data/external/multilingual_e2_v1",
+  "report": "reports/entity_matching/stage_e2",
+  "historical_corpus": "data/external/international_v2/processed",
+  "positive_cap_per_entity_direction": 12,
+  "negative_queries_per_language_split": 5000,
+  "negative_top_k": 6,
+  "lexical_candidate_window": 48,
+  "splits": {"Train": 0.7, "Development": 0.15, "Test": 0.15},
+  "network_in_builder": false,
+  "train_models": false,
+  "evaluate_test": false,
+  "historical_holdout_use": false,
+  "reference_supervision_is_human_gold": false,
+  "license_pending_in_supervision": false,
+  "wikidata_in_supervision": false,
+  "test_policy": "only new fully identified groups with no historical identity or normalized-name exposure; unresolved relations quarantine"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "preparation_only_no_training_authorized_by_this_config",
+  "seed": 567,
+  "dataset": "data/external/multilingual_e2_2_v1",
+  "common_dimension": 768,
+  "projection": "independent Linear(input_dimension,768,bias=True) followed by L2",
+  "input_normalization": "project normalize_name; cache the exact normalized string",
+  "backbones": {
+    "en": {"name": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext", "revision": "090663c3ae57bf35ffe4d0d468a2a88d03051a4d", "dimension": 768, "pooling": "CLS", "frozen": true},
+    "ja_zh_ru": {"name": "intfloat/multilingual-e5-small", "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3", "dimension": 384, "pooling": "attention_mask_mean", "prefix": "query: ", "quantization": "qint8_avx512_vnni", "frozen": true}
+  },
+  "first_primary_experiment": ["en", "ja"],
+  "Chinese": "optional later alignment-only research pilot; mainland simplified/Test limitations remain",
+  "Russian": "deferred: no licensed independently supported supervision",
+  "english_initialization": "identity matrix, zero bias; keep frozen identity if learned projection does not improve Development against raw SapBERT",
+  "loss": "symmetric multi-positive InfoNCE with exact identity positives and safe-negative mask",
+  "temperature": 0.07,
+  "groups_per_batch": 32,
+  "views_per_group": 2,
+  "max_epochs": 30,
+  "patience": 5,
+  "optimizer": "AdamW",
+  "english_learning_rate": 0.0001,
+  "alignment_learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "cpu_threads": 2,
+  "selection": "Development only; directed group-macro MRR, Recall@K and precision/coverage guard",
+  "encode_Test": false,
+  "train_models": false,
+  "synthetic_augmentation": false,
+  "integration": false
+}

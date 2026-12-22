@@ -1,0 +1,18 @@
+{
+  "seed": 567,
+  "dataset_dir": "data/external/international_v2",
+  "raw_source_dir": "data/external/international_v1",
+  "context_pair_dir": "data/external/context/international_pairs_v1",
+  "benchmark_result_dir": "reports/entity_matching/stage_d9/full_clean",
+  "superseded_dataset": "data/external/international_v1/processed",
+  "superseded_reason": "Unresolved aliases needed shared source-entity groups; corrected before any method tuning in a new immutable version",
+  "primary_model_config": "configs/entity_matching_research.json",
+  "candidate_ks": [50, 100, 200],
+  "rrf_constant": 60,
+  "encoder_keys": ["e5", "minilm"],
+  "max_query_length": 64,
+  "bootstrap_replicates": 1000,
+  "holdout_evaluation_authorized": false,
+  "context_training_authorized": false,
+  "production_replacement": false
+}

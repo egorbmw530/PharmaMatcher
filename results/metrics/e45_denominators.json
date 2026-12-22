@@ -1,0 +1,29 @@
+{
+  "en_en": {
+    "pairs": 27848,
+    "groups": 5010,
+    "excluded": {
+      "unverified_structure": 6783,
+      "equivalent": 1350,
+      "ambiguous_alias": 282
+    }
+  },
+  "en_ja": {
+    "pairs": 19070,
+    "groups": 3852,
+    "excluded": {
+      "unverified_structure": 3101,
+      "ambiguous_alias": 95,
+      "equivalent": 18
+    }
+  },
+  "ja_ja": {
+    "pairs": 406,
+    "groups": 306,
+    "excluded": {
+      "unverified_structure": 137,
+      "equivalent": 7,
+      "ambiguous_alias": 1
+    }
+  }
+}

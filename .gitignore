@@ -1,0 +1,113 @@
+# Local datasets and embeddings. Keep only documentation/placeholders in Git.
+/data/*
+/manual_downloaded/
+# Detailed local E2.1 source URL inventories are audit data, not Git artifacts.
+/reports/entity_matching/stage_e2_1/source_links.csv
+/reports/entity_matching/stage_e2_1/source_catalog.jsonl
+!/data/README.md
+!/data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.npy
+*.npz
+*.exe
+snapshots/
+
+# Model binaries: already tracked historical V2 files remain in the index;
+# new weights are ignored, including files under the V2 export directory.
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.pickle
+/models/*
+!/models/*.csv
+!/models/entity_matching_v2/
+/models/entity_matching_v2/*
+!/models/entity_matching_v2/config.json
+
+# Jupyter and Python caches.
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+.huggingface/
+
+# Local Python environments and build output.
+.venv/
+venv/
+env/
+.conda/
+build/
+dist/
+*.egg-info/
+
+# Credentials, local configuration and machine-specific tooling.
+.env
+.env.*
+!.env.example
+secrets/
+secrets.*
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+.codex/
+.vscode/
+.idea/
+
+# Temporary files and operating-system metadata.
+*.log
+*.tmp
+*.bak
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# E4/E5 local query caches and bulky per-name retrieval snapshots.
+/reports/entity_matching/stage_e4_e5/queries_*.json
+/reports/entity_matching/stage_e4_e5/baseline_en_*.json
+/reports/entity_matching/stage_e4_e5/equivalence_keys.json
+/reports/entity_matching/stage_e4_e5/evaluation_universes.json
+/reports/entity_matching/stage_e4_e5/e1_candidate_pools.json
+/reports/entity_matching/stage_e4_e5/e1_comparison*.json
+
+# Product justification: compressed per-query caches stay local.
+/reports/entity_matching/stage_product_pilot/per_query_predictions/
+/reports/entity_matching/stage_product_pilot/preservation_before.json
+/reports/entity_matching/stage_product_pilot/precision_coverage.csv
+
+# MVP v2 local per-query caches; aggregate reports remain reviewable.
+/reports/entity_matching/stage_mvp_v2/*predictions.jsonl
+/reports/entity_matching/stage_mvp_v2/retrieval_errors.csv
+/reports/entity_matching/stage_mvp_v2/runtime_v?.json
+
+# Final local runtime build: weights/data/vendor and generated private reports.
+/integration/**/runtime/
+/integration/**/vendor/
+/integration/**/runtime_data/
+
+# Local research evidence and third-party material. The portfolio is assembled
+# from an explicit file list. Existing tracked historical files retain Git status.
+/teammates/
+/integration/
+/reports/
+/docs/*.docx
+/docs/*.pdf
+/PM-02A/*.csv
+/PM-02A/summary.json
+/PM-02B/candidate_v1/

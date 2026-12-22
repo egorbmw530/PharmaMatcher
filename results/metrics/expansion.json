@@ -1,0 +1,41 @@
+{
+  "PM-02A": {
+    "source": "PM-02A/REPORT.md",
+    "unambiguous_e22_entities": 3275,
+    "conditional_ru_zh_name_ceiling": [
+      7,
+      25
+    ],
+    "verified_new_ru_zh_names": [
+      0,
+      0
+    ]
+  },
+  "PM-02B": {
+    "source": "PM-02B/candidate_v1/summary.json",
+    "confirmed_crosswalk_unique_entities": {
+      "FDA GSRS": 2875,
+      "Wikidata": 233
+    },
+    "weak_local_candidates": {
+      "ru": {
+        "distinct_name_entity_pairs": 98,
+        "new_train_name_entity_pairs": 93
+      },
+      "zh": {
+        "distinct_name_entity_pairs": 224,
+        "new_train_name_entity_pairs": 207
+      }
+    },
+    "additional_train_groups_by_language": {
+      "ru": 0,
+      "zh": 0
+    },
+    "new_registry_entities": 0,
+    "hard_candidates": 215,
+    "hard_admitted": 11,
+    "overlapping_entities": 198,
+    "new_en_ru_pairs": 0,
+    "new_en_zh_pairs": 0
+  }
+}

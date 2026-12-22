@@ -1,0 +1,2 @@
+# Подготовка данных/стандартные HTTPS collectors без torch.
+-r requirements-core.txt

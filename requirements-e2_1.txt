@@ -1,0 +1,11 @@
+# Data audit/build only, Python3.10; no torch or model downloads.
+numpy==2.2.6
+pandas==2.3.3
+beautifulsoup4==4.15.0
+pykakasi==2.3.0
+pypinyin==0.55.0
+opencc-python-reimplemented==0.1.7
+Unidecode==1.4.0
+openpyxl==3.1.5
+PyYAML==6.0.3
+defusedxml==0.7.1

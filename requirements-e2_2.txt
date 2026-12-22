@@ -1,0 +1,2 @@
+# E2.2 read-only data engineering and E3 preparation, no neural training.
+-r requirements-e2_1.txt

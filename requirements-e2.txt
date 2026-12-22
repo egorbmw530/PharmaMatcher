@@ -1,0 +1,7 @@
+# Офлайн подготовка E2; без torch и загрузки новых моделей.
+-r requirements-core.txt
+beautifulsoup4==4.15.0
+pykakasi==2.3.0
+pypinyin==0.55.0
+opencc-python-reimplemented==0.1.7
+Unidecode==1.4.0
